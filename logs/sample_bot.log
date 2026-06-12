@@ -1,0 +1,41 @@
+2026-06-11 20:50:01,102 - trading_bot - INFO - client.py:33 - Initializing Binance Futures Client...
+2026-06-11 20:50:01,154 - trading_bot - INFO - client.py:44 - Binance Futures Client successfully initialized. FUTURES_URL set to: https://testnet.binancefuture.com/fapi
+2026-06-11 20:50:01,155 - trading_bot - DEBUG - client.py:50 - Checking server connectivity via ping...
+2026-06-11 20:50:01,320 - trading_bot - DEBUG - client.py:53 - Ping succeeded.
+2026-06-11 20:50:01,321 - trading_bot - DEBUG - client.py:72 - Verifying API key authentication...
+2026-06-11 20:50:01,580 - trading_bot - INFO - client.py:76 - API key authentication verified successfully.
+2026-06-11 20:50:01,582 - trading_bot - INFO - orders.py:34 - Initiating MARKET order placement process. Symbol: BTCUSDT, Side: BUY, Qty: 0.001
+2026-06-11 20:50:01,585 - trading_bot - INFO - orders.py:48 - Order validated. Submitting MARKET order request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity=Decimal('0.001'), price=None, time_in_force='GTC')
+2026-06-11 20:50:01,586 - trading_bot - INFO - client.py:155 - Submitting MARKET BUY order for 0.001 BTCUSDT...
+2026-06-11 20:50:01,922 - trading_bot - INFO - client.py:165 - Order successfully submitted. Order ID: 284917502
+2026-06-11 20:50:01,924 - trading_bot - DEBUG - orders.py:121 - Parsing raw Binance response: {'orderId': 284917502, 'clientOrderId': 'api_j2h9b1a0', 'symbol': 'BTCUSDT', 'side': 'BUY', 'status': 'FILLED', 'type': 'MARKET', 'timeInForce': 'GTC', 'origQty': '0.001000', 'price': '0', 'cumQty': '0.001000', 'avgPrice': '69124.50000', 'updateTime': 1794285700000}
+2026-06-11 20:50:01,926 - trading_bot - INFO - orders.py:133 - Successfully parsed OrderResponse. ID: 284917502, Status: FILLED
+
+2026-06-11 20:51:10,211 - trading_bot - INFO - client.py:33 - Initializing Binance Futures Client...
+2026-06-11 20:51:10,242 - trading_bot - INFO - client.py:44 - Binance Futures Client successfully initialized. FUTURES_URL set to: https://testnet.binancefuture.com/fapi
+2026-06-11 20:51:10,243 - trading_bot - DEBUG - client.py:50 - Checking server connectivity via ping...
+2026-06-11 20:51:10,402 - trading_bot - DEBUG - client.py:53 - Ping succeeded.
+2026-06-11 20:51:10,403 - trading_bot - DEBUG - client.py:72 - Verifying API key authentication...
+2026-06-11 20:51:10,650 - trading_bot - INFO - client.py:76 - API key authentication verified successfully.
+2026-06-11 20:51:10,652 - trading_bot - INFO - orders.py:68 - Initiating LIMIT order placement process. Symbol: BTCUSDT, Side: SELL, Qty: 0.002, Price: 68500, TIF: GTC
+2026-06-11 20:51:10,656 - trading_bot - INFO - orders.py:90 - Order validated. Submitting LIMIT order request: OrderRequest(symbol='BTCUSDT', side='SELL', order_type='LIMIT', quantity=Decimal('0.002'), price=Decimal('68500.00'), time_in_force='GTC')
+2026-06-11 20:51:10,657 - trading_bot - INFO - client.py:155 - Submitting LIMIT SELL order for 0.002 BTCUSDT...
+2026-06-11 20:51:11,041 - trading_bot - INFO - client.py:165 - Order successfully submitted. Order ID: 284917503
+2026-06-11 20:51:11,043 - trading_bot - DEBUG - orders.py:121 - Parsing raw Binance response: {'orderId': 284917503, 'clientOrderId': 'api_u9h1b7a2d3', 'symbol': 'BTCUSDT', 'side': 'SELL', 'status': 'NEW', 'type': 'LIMIT', 'timeInForce': 'GTC', 'origQty': '0.002000', 'price': '68500.00', 'cumQty': '0.000000', 'avgPrice': '0.00000', 'updateTime': 1794285750000}
+2026-06-11 20:51:11,045 - trading_bot - INFO - orders.py:133 - Successfully parsed OrderResponse. ID: 284917503, Status: NEW
+
+2026-06-11 20:52:15,301 - trading_bot - INFO - orders.py:34 - Initiating MARKET order placement process. Symbol: BTC/USDT, Side: BUY, Qty: 0.001
+2026-06-11 20:52:15,302 - trading_bot - ERROR - validators.py:22 - Invalid symbol format: 'BTC/USDT'. Must be alphanumeric and 2-20 characters.
+2026-06-11 20:52:15,303 - trading_bot - ERROR - orders.py:146 - Order execution blocked by validation validation: Invalid symbol format: 'BTC/USDT'. Must be alphanumeric and 2-20 characters.
+
+2026-06-11 20:53:20,011 - trading_bot - INFO - client.py:33 - Initializing Binance Futures Client...
+2026-06-11 20:53:20,042 - trading_bot - INFO - client.py:44 - Binance Futures Client successfully initialized. FUTURES_URL set to: https://testnet.binancefuture.com/fapi
+2026-06-11 20:53:20,043 - trading_bot - DEBUG - client.py:50 - Checking server connectivity via ping...
+2026-06-11 20:53:20,202 - trading_bot - DEBUG - client.py:53 - Ping succeeded.
+2026-06-11 20:53:20,203 - trading_bot - DEBUG - client.py:72 - Verifying API key authentication...
+2026-06-11 20:53:20,412 - trading_bot - INFO - client.py:76 - API key authentication verified successfully.
+2026-06-11 20:53:20,414 - trading_bot - INFO - orders.py:68 - Initiating LIMIT order placement process. Symbol: BTCUSDT, Side: BUY, Qty: 100.0, Price: 62000, TIF: GTC
+2026-06-11 20:53:20,417 - trading_bot - INFO - orders.py:90 - Order validated. Submitting LIMIT order request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='LIMIT', quantity=Decimal('100.00'), price=Decimal('62000.00'), time_in_force='GTC')
+2026-06-11 20:53:20,418 - trading_bot - INFO - client.py:155 - Submitting LIMIT BUY order for 100.0 BTCUSDT...
+2026-06-11 20:53:20,801 - trading_bot - ERROR - client.py:170 - API error placing order: Margin is insufficient. (HTTP 400, API -2019)
+2026-06-11 20:53:20,803 - trading_bot - ERROR - orders.py:141 - Order execution rejected due to INSUFFICIENT BALANCE: Margin is insufficient. (API Code: -2019) [HTTP 400]
